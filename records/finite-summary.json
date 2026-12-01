@@ -1,0 +1,10 @@
+{
+  "cutoff": 4096,
+  "interval_scale": 1000000000000,
+  "log_series_terms": 20,
+  "primes": 564,
+  "prime_powers": 604,
+  "real_cutoff_cells": 4095,
+  "sharpened_A": "11/5",
+  "sharpened_B": "7/5"
+}

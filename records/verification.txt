@@ -1,0 +1,11 @@
+XISOSIS · verification record · 1 December 2026
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib v4.36.0 at fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Python 3.12.14; PyMuPDF 1.26.6; SciPy 1.17.0; SymPy 1.14.0.
+
+Lean build completed successfully. 95 kernel axiom queries passed (86 example declarations plus nine parent reconstructions).
+Finite census passed: 4,095 real cutoff cells, 564 primes, 604 prime powers.
+Finite bounds: 11/5 for |S(x)-x| and 7/5 for the matching discrepancy, in units of sqrt(x) on [2,4096].
+Model checks passed: two exact full-edge determinants, two rooted traces, one factorization, 56 diagnostic angular moments.
+Publication checks passed: 50 numerical rows, 26 parent-source citations, 33 numbered results, and 95 printed proof bodies.
+All 90 page backgrounds, running titles, MIT licence and publication placeholders were checked.
