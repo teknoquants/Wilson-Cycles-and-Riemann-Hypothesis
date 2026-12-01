@@ -8,4 +8,4 @@ Finite census passed: 4,095 real cutoff cells, 564 primes, 604 prime powers.
 Finite bounds: 11/5 for |S(x)-x| and 7/5 for the matching discrepancy, in units of sqrt(x) on [2,4096].
 Model checks passed: two exact full-edge determinants, two rooted traces, one factorization, 56 diagnostic angular moments.
 Publication checks passed: 50 numerical rows, 26 parent-source citations, 33 numbered results, and 95 printed proof bodies.
-All 90 page backgrounds, running titles, MIT licence and publication placeholders were checked.
+All 90 page backgrounds, running titles, MIT licence and publication identifiers were checked.

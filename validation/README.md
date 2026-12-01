@@ -1,7 +1,7 @@
 # From Wilson Cycles to Chebyshev’s $\psi(x)$ — Bounds on $\lvert\psi(x)-\widehat{\psi}_W(x)\rvert$ and $\lvert\widehat{\psi}_W(x)-x\rvert$ — and the Riemann Hypothesis
 
-GitHub · [GITHUB PLACEHOLDER]  
-DOI · [DOI PLACEHOLDER]
+GitHub · [https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis](https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis)  
+DOI · [https://doi.org/10.5281/zenodo.24723822](https://doi.org/10.5281/zenodo.24723822)
 
 ## Run the validation programs
 

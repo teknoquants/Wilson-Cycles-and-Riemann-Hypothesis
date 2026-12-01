@@ -125,8 +125,8 @@ def page_layout(doc):
                 raise ValueError(f"Page {number} background differs from black")
     for i in [0, 88]:
         page = doc[i].get_text()
-        if not all(token in page for token in ("[GITHUB PLACEHOLDER]", "[DOI PLACEHOLDER]")):
-            raise ValueError(f"Missing publication placeholder on page {i+1}")
+        if not all(token in page for token in ("https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis", "https://doi.org/10.5281/zenodo.24723822")):
+            raise ValueError(f"Missing publication identifiers on page {i+1}")
     if not all(x in doc[89].get_text() for x in ("MIT License", "Permission is hereby granted", "NONINFRINGEMENT")):
         raise ValueError("The full MIT licence is missing")
     if doc.embfile_get("LICENSE.txt") != (ROOT / "LICENSE").read_bytes():
