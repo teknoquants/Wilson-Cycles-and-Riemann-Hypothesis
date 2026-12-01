@@ -4,6 +4,9 @@ Permission is herebygranted, free of charge, to any person obtaining a copy of t
 The above copyright notice and this permission notice shall be included in all copies or sub‐tantial portions of the Software.
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE   SOFTWARE.
 Previously released W2 materials retain their own attribution.
+
+GitHub · https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis
+DOI · https://doi.org/10.5281/zenodo.24723822
 -/
 
 import E2b.Arithmetic

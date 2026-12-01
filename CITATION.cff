@@ -23,7 +23,7 @@
 # Previously released W2 materials retain their own attribution.
 
 cff-version: 1.2.0
-message: "Please cite this paper and its accompanying software. GitHub [GITHUB PLACEHOLDER]. DOI [DOI PLACEHOLDER]."
+message: "Please cite this paper and its accompanying software. GitHub https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis. DOI https://doi.org/10.5281/zenodo.24723822."
 type: software
 title: "From Wilson Cycles to Chebyshev’s ψ(x) — Bounds on |ψ(x) − ψ̂_W(x)| and |ψ̂_W(x) − x| — and the Riemann Hypothesis"
 authors:
@@ -36,3 +36,5 @@ authors:
 version: 1.0.0
 date-released: 2026-12-01
 license: MIT
+doi: "10.5281/zenodo.24723822"
+repository-code: "https://github.com/teknoquants/Wilson-Cycles-and-Riemann-Hypothesis"
